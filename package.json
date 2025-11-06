@@ -1,0 +1,16 @@
+{
+  "name": "fundix-appium-tests",
+  "version": "1.0.0",
+  "description": "Appium mobile automation tests for Fundix app",
+  "main": "index.js",
+  "scripts": {
+    "test": "node tests/fundix-mobile-test.js"
+  },
+  "keywords": ["appium", "automation", "mobile", "testing", "android"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "appium": "^2.0.0",
+    "webdriverio": "^8.0.0"
+  }
+}
